@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Sutra — Class 11 and 12 PCMB",
+      "hasCanvas": false,
+      "bodyTextLen": 542,
+      "bodyTextHash": "78cb35c4c73e9f619254c35432f74731a2b86e6713b58cbd038a45010fe81ed4",
+      "bodyTextPrefix": "CLASS 11 AND 12 · PCMB Sutra Open a textbook PDF and read every ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Sutra — Class 11 and 12 PCMB",
+      "hasCanvas": false,
+      "bodyTextLen": 542,
+      "bodyTextHash": "78cb35c4c73e9f619254c35432f74731a2b86e6713b58cbd038a45010fe81ed4",
+      "bodyTextPrefix": "CLASS 11 AND 12 · PCMB Sutra Open a textbook PDF and read every ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
